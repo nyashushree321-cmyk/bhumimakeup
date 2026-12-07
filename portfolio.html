@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Bhumi Makeover Artistry</title>
+  <meta name="description" content="Gallery of bridal and party makeup transformations.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <div class="top">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <b>Bh</b>
+        <div>
+          <span>BHUMI</span>
+          <small>MAKEOVER ARTISTRY</small>
+        </div>
+      </a>
+
+      <button class="burger" aria-label="Menu" onclick="document.getElementById('m').classList.toggle('open')">☰</button>
+
+      <ul class="menu" id="m">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="on">Portfolio</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Book Now</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ========== PAGE BANNER ========== -->
+  <header class="page-hero">
+    <div class="crumb">Home / Portfolio</div>
+    <h1>Our Portfolio</h1>
+    <p>Real looks, real celebrations.</p>
+  </header>
+
+  <!-- ========== GALLERY ========== -->
+  <section class="">
+    <div class="wrap">
+
+      <!-- Filter buttons -->
+      <div class="filters">
+        <button class="on" data-f="all">All</button>
+        <button data-f="bridal">Bridal</button>
+        <button data-f="party">Party</button>
+        <button data-f="hair">Hair</button>
+        <button data-f="saree">Saree</button>
+      </div>
+
+      <!-- Photos: change data-img to your own image path -->
+      <div class="gal">
+        <div class="ph" data-c="bridal" data-img="images/pfbridal.png"><span class="tag">Bridal</span></div>
+        <div class="ph" data-c="party" data-img="images/pfparty.png"><span class="tag">Party</span></div>
+        <div class="ph" data-c="hair" data-img="images/sareeandhair.png"><span class="tag">Hair</span></div>
+        <div class="ph" data-c="saree" data-img="images/sareestyle.png"><span class="tag">Saree</span></div>
+
+        <div class="ph" data-c="bridal" data-img="images/bridal.png"><span class="tag">Bridal</span></div>
+        <div class="ph" data-c="party" data-img="images/part2.png"><span class="tag">Party</span></div>
+        <div class="ph" data-c="hair" data-img="images/hair2.png"><span class="tag">Hair</span></div>
+        <div class="ph" data-c="saree" data-img="images/saree2.png"><span class="tag">Saree</span></div>
+
+        <div class="ph" data-c="bridal" data-img="images/recption.png"><span class="tag">Bridal</span></div>
+        <div class="ph" data-c="party" data-img="images/party3.png"><span class="tag">Party</span></div>
+        <div class="ph" data-c="hair" data-img="images/hair3.png"><span class="tag">Hair</span></div>
+        <div class="ph" data-c="saree" data-img="images/saree3.png"><span class="tag">Saree</span></div>
+      </div>
+
+      <a class="link" href="https://www.instagram.com/bhumi_makeoverartistry" target="_blank" rel="noopener">See more on Instagram</a>
+
+    </div>
+  </section>
+
+  <!-- ========== CALL TO ACTION ========== -->
+  <section class="cta">
+    <h2>Ready to look your best?</h2>
+    <p>Dates fill up quickly in wedding season. Reserve yours today.</p>
+    <a class="btn" href="contact.html">Book Your Appointment</a>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="wrap">
+
+      <a href="index.html" class="logo">
+        <b style="font-size:60px">Bh</b>
+        <div>
+          <span>BHUMI</span>
+          <small>MAKEOVER ARTISTRY</small>
+        </div>
+      </a>
+
+      <ul>
+        <li>📞 <a href="tel:+910000000000">+91 00000 00000</a></li>
+        <li>✉️ <a href="mailto:hello@example.com">hello@example.com</a></li>
+        <li>📷 <a href="https://www.instagram.com/bhumi_makeoverartistry" target="_blank" rel="noopener">@bhumi_makeoverartistry</a></li>
+        <li>📍 Serving Bengaluru &amp; Beyond</li>
+      </ul>
+
+      <ul>
+        <li><a href="bridal-makeup.html">Bridal Makeup</a></li>
+        <li><a href="party-makeup.html">Party Makeup</a></li>
+        <li><a href="hairstyling.html">Hairstyling</a></li>
+        <li><a href="saree-draping.html">Saree Draping</a></li>
+        <li><a href="testimonials.html">Reviews</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+
+    </div>
+    <p class="copy">© 2026 Bhumi Makeover Artistry. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== WHATSAPP BUTTON ========== -->
+  <a class="wa" href="https://wa.me/910000000000" target="_blank" rel="noopener"><i>✆</i> Chat on WhatsApp</a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

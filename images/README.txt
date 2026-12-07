@@ -1,0 +1,1 @@
+Put photos here (hero-bride.jpg, bride-1.jpg, before.jpg, after.jpg, g1.jpg..g12.jpg, bhumi.jpg). They load automatically wherever data-img points to them.
