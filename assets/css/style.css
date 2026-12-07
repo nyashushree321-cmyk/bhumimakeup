@@ -550,3 +550,4 @@ section:not(.quote):not(.cta):not(.about)>.wrap::after{right:-330px;bottom:4%;ba
 /* hero: remove white ring / dashed lines on the photo side */
 .hx-deco .r1,.hx-deco .r2{display:none!important}
 .hx-photo::before{display:none!important}
+[id]{scroll-margin-top:110px}
