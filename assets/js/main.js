@@ -83,7 +83,7 @@ if (bf) {
 // Scroll reveal + number count-up
 (function () {
   var els = document.querySelectorAll(
-    '.head,.card,.look,.t,.step,.post,.stat>div,.pkg,.feat .card,.gal .ph,.faq details,.grid2>*,.about-grid>*,.insta .ph,.info,.quote blockquote,.tl-item,.chips span'
+    '.head,.card,.look,.t,.step,.post,.stat>div,.pkg,.feat .card,.gal .ph,.faq details,.grid2>*,.about-grid>*,.insta .ph,.info,.quote blockquote,.tl-item,.chips span,.cats a'
   );
   els.forEach(function (e, i) {
     e.classList.add('rv');
